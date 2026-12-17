@@ -10,7 +10,7 @@ license {
 
 genrule {
     name: "floral_google_camera_apk_set",
-    srcs: ["prebuilt/GoogleCameraCoral.apks.*"],
+    srcs: ["prebuilt/GoogleCameraFloral.apks.*"],
     out: ["GoogleCameraFloral.apks"],
     cmd: "cat $(in) > $(out)",
 }

@@ -17,7 +17,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 CHUNK_SIZE = 64 * 1024 * 1024  # GitHub's per-file limit is 100 MiB.
-PREFIX = "GoogleCameraCoral.apks."
+PREFIX = "GoogleCameraFloral.apks."
 
 
 def digest(path):
